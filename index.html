@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Verso Avengers: Doomsday</title>
+<meta name="description" content="Il dossier per arrivare pronti ad Avengers: Doomsday: i titoli da vedere, le scene dopo i titoli, i personaggi e chi sono i volti nuovi.">
+<meta name="theme-color" content="#08090a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Doomsday">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="icon" type="image/png" href="img/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Verso Avengers: Doomsday">
+<meta property="og:description" content="I titoli da vedere, le scene dopo i titoli e tutti i personaggi, prima del 16 dicembre.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#08090a; --bg2:#0d100f; --card:#121615; --card2:#171c1a; --line:rgba(170,184,178,.14); --line2:rgba(170,184,178,.26);
+  --text:#e7ece9; --muted:#97a19c; --dim:#6b7570; --steel:#aab8b2;
+  --green:#2fbf71; --green2:#1d8f52; --gdeep:#0f2a1b; --glow:rgba(47,191,113,.35);
+  --gold:#c8a24a; --warn:#e0b13a;
+  --r:16px; --serif:'Cinzel',Georgia,'Times New Roman',serif; --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(1200px 600px at 80% -10%,rgba(47,191,113,.10),transparent 60%),
+             radial-gradient(900px 500px at -10% 30%,rgba(47,191,113,.05),transparent 60%),
+             repeating-linear-gradient(90deg,rgba(255,255,255,.012) 0 1px,transparent 1px 120px)}
+a{color:var(--green)}
+img{display:block}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:0 22px}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;z-index:1;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center 20%;opacity:.22;filter:saturate(.6) blur(2px);transform:scale(1.08)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,9,10,.3),var(--bg) 92%),linear-gradient(90deg,var(--bg) 5%,transparent 60%)}
+.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:end;padding-top:64px;padding-bottom:40px}
+.kicker{font:600 12px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--green);display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:28px;height:1px;background:var(--green)}
+.hero h1{font:900 clamp(40px,6.4vw,84px)/.95 var(--serif);letter-spacing:.02em;margin:18px 0 14px;
+  background:linear-gradient(180deg,#f2f5f3 0%,#b9c6bf 55%,#7f8c86 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 60px rgba(47,191,113,.15)}
+.hero h1 span{display:block;font-size:.42em;letter-spacing:.24em;color:var(--green);-webkit-text-fill-color:var(--green);margin-bottom:6px}
+.hero p.lead{color:var(--muted);max-width:600px;font-size:16.5px;margin:0}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{background:linear-gradient(180deg,rgba(23,28,26,.85),rgba(13,16,15,.85));border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.stat.big{grid-column:1/-1;display:flex;align-items:center;gap:18px}
+.stat .n{font:700 34px/1 var(--serif);color:var(--text)}
+.stat .n small{font-size:15px;color:var(--muted);font-family:var(--sans);font-weight:500}
+.stat .l{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.ring{width:76px;height:76px;flex:none}
+.bar{height:6px;background:rgba(255,255,255,.06);border-radius:9px;overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--green2),var(--green));box-shadow:0 0 12px var(--glow);border-radius:9px;transition:width .6s}
+
+/* ---------- TABS ---------- */
+.tabs{position:sticky;top:0;z-index:20;background:rgba(8,9,10,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs .wrap::-webkit-scrollbar{display:none}
+.tab{background:none;border:0;padding:18px 18px 16px;font:600 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid transparent;white-space:nowrap;transition:.2s}
+.tab:hover{color:var(--text)}
+.tab.on{color:var(--text);border-color:var(--green);text-shadow:0 0 18px var(--glow)}
+.tab b{font-family:var(--serif);font-weight:700;color:var(--green);margin-right:8px}
+.page{display:none;position:relative;z-index:1;padding:40px 0 90px}
+.page.on{display:block;animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* ---------- SECTION HEADS ---------- */
+.sh{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin:0 0 22px}
+.sh h2{font:700 clamp(24px,3vw,34px)/1.1 var(--serif);margin:6px 0 0;letter-spacing:.02em}
+.sh p{color:var(--muted);margin:6px 0 0;max-width:680px}
+.h3{font:700 20px/1.2 var(--serif);margin:46px 0 6px;letter-spacing:.03em;display:flex;align-items:center;gap:12px}
+.h3 .dot{width:10px;height:10px;border-radius:50%;box-shadow:0 0 12px currentColor}
+.sub{color:var(--muted);margin:0 0 18px;font-size:14px}
+
+/* ---------- CONTROLS ---------- */
+.seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px}
+.seg button{background:none;border:0;padding:9px 16px;border-radius:999px;font-size:13px;font-weight:600;color:var(--muted)}
+.seg button.on{background:var(--green);color:#04130a}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:500;color:var(--muted);transition:.2s}
+.chip:hover{border-color:var(--line2);color:var(--text)}
+.chip.on{border-color:var(--green);color:var(--text);background:var(--gdeep)}
+.search{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 16px;color:var(--text);min-width:230px;font:inherit;outline:none}
+.search:focus{border-color:var(--green)}
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:22px}
+
+/* ---------- DOOMSDAY CARDS ---------- */
+.dlist{display:flex;flex-direction:column;gap:14px}
+.dcard{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:border-color .25s,box-shadow .25s}
+.dcard:hover{border-color:var(--line2)}
+.dcard.open{border-color:rgba(47,191,113,.45);box-shadow:0 0 0 1px rgba(47,191,113,.15),0 20px 60px -20px rgba(47,191,113,.25)}
+.dhead{display:grid;grid-template-columns:auto 86px 1fr auto;gap:18px;align-items:center;padding:14px 18px 14px 14px;cursor:pointer}
+.ord{font:900 30px/1 var(--serif);color:transparent;-webkit-text-stroke:1px var(--steel);width:52px;text-align:center}
+.dcard.open .ord,.dcard:hover .ord{-webkit-text-stroke:1px var(--green);color:rgba(47,191,113,.12)}
+.poster{width:86px;aspect-ratio:2/3;border-radius:10px;object-fit:cover;background:#1b201e;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.dtitle{font:700 19px/1.2 var(--serif);margin:0 0 4px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--muted)}
+.tag{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);font-size:11.5px;font-weight:600;letter-spacing:.04em}
+.tag i{width:7px;height:7px;border-radius:50%}
+.why{color:#c9d1cd;margin:8px 0 0;font-size:14px}
+.dright{display:flex;flex-direction:column;align-items:end;gap:10px}
+.seen{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line2);background:transparent;border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:600;color:var(--muted);transition:.2s;white-space:nowrap}
+.seen .box{width:16px;height:16px;border-radius:5px;border:1.5px solid var(--steel);display:grid;place-items:center;font-size:11px;line-height:1}
+.seen.on{background:var(--gdeep);border-color:var(--green);color:var(--text)}
+.seen.on .box{background:var(--green);border-color:var(--green);color:#03130a}
+.chev{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .3s;color:var(--muted)}
+.dcard.open .chev{transform:rotate(180deg);color:var(--green);border-color:var(--green)}
+.dbody{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s ease}
+.dcard.open .dbody{grid-template-rows:1fr}
+.dbody>div{overflow:hidden}
+.dinner{padding:4px 22px 26px;border-top:1px solid var(--line);margin-top:2px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px;margin:20px 0 6px}
+.gal:has(.shot:nth-child(4)){grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}
+.shot{position:relative;margin:0;border-radius:12px;overflow:hidden;background:#141917;aspect-ratio:16/9;cursor:zoom-in;border:1px solid var(--line)}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.shot:hover img{transform:scale(1.05)}
+.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 9px;font-size:12.5px;font-weight:500;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.story{columns:2 340px;column-gap:34px;margin-top:18px}
+.story p{margin:0 0 14px;color:#cfd6d2;break-inside:avoid}
+.story p:first-child::first-letter{font:700 46px/.9 var(--serif);float:left;margin:4px 10px 0 0;color:var(--green)}
+.lbl{font:600 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--green);margin:22px 0 12px}
+.people{display:flex;flex-wrap:wrap;gap:10px}
+.pchip{display:flex;align-items:center;gap:9px;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:4px 14px 4px 4px;font-size:13px;font-weight:500;transition:.2s}
+.pchip:hover{border-color:var(--green)}
+.av{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:top;background:#1d2421;flex:none}
+.pcmini{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:10px}
+.pcm{display:flex;gap:12px;background:var(--bg2);border:1px solid var(--line);border-left:3px solid var(--green);border-radius:12px;padding:12px}
+.pcm b{display:block;font-size:13.5px;margin-bottom:3px}
+.pcm span{font-size:13px;color:var(--muted)}
+.extras{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(270px,100%),1fr));gap:12px}
+.xcard{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;cursor:pointer;transition:.2s}
+.xcard:hover{border-color:var(--line2);transform:translateY(-2px)}
+.xcard img{width:58px;aspect-ratio:2/3;object-fit:cover;border-radius:7px;flex:none;background:#1b201e}
+.xcard b{font-size:14px;display:block;margin-bottom:4px}
+.xcard span{font-size:12.5px;color:var(--muted)}
+
+/* ---------- FILM GRID ---------- */
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(168px,100%),1fr));gap:18px}
+.fcard{position:relative;cursor:pointer;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line);transition:.25s}
+.fcard:hover{transform:translateY(-4px);border-color:var(--line2);box-shadow:0 18px 40px -18px rgba(0,0,0,.8)}
+.fcard .poster{width:100%;border-radius:0;box-shadow:none}
+.fcard.serie .poster{aspect-ratio:2/3;object-position:center}
+.fcard .fi{padding:10px 12px 12px}
+.fcard .ft{font-weight:600;font-size:13.5px;line-height:1.3}
+.fcard .fy{font-size:12px;color:var(--muted);margin-top:3px}
+.fcard .badge{position:absolute;top:9px;left:9px;font:700 10.5px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:5px 8px;border-radius:6px;background:rgba(8,9,10,.8);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);border:1px solid var(--line2)}
+.fcard .dot{position:absolute;top:9px;right:9px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;background:rgba(8,9,10,.75);border:1px solid var(--line2);color:var(--dim)}
+.fcard.isseen .dot{background:var(--green);color:#03130a;border-color:var(--green)}
+.fcard.dd::after{content:"DOOMSDAY";position:absolute;left:9px;top:38px;font:700 9.5px/1 var(--sans);letter-spacing:.12em;padding:4px 7px;border-radius:5px;background:var(--green);color:#03130a}
+
+/* ---------- CHARACTERS ---------- */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(176px,100%),1fr));gap:16px}
+.ccard{position:relative;cursor:pointer;border-radius:16px;overflow:hidden;aspect-ratio:3/4.1;background:var(--card);border:1px solid var(--line);transition:.25s}
+.ccard:hover{transform:translateY(-4px);border-color:var(--cc,var(--green));box-shadow:0 18px 40px -16px var(--cc,var(--glow))}
+.ccard img,.ccard .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.ccard .cg{position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(5,7,6,.95) 88%)}
+.ccard .ci{position:absolute;left:0;right:0;bottom:0;padding:12px 14px}
+.ccard .cn{font:700 16px/1.15 var(--serif)}
+.ccard .ca{font-size:12px;color:var(--steel);margin-top:3px}
+.ccard .ddflag{position:absolute;top:10px;right:10px;font:700 9.5px/1 var(--sans);letter-spacing:.12em;padding:5px 8px;border-radius:6px}
+.ddflag.c{background:var(--green);color:#03130a}
+.ddflag.p{background:rgba(224,177,58,.18);color:var(--warn);border:1px solid rgba(224,177,58,.5)}
+.ph{display:grid;place-items:center;font:900 44px/1 var(--serif);color:rgba(255,255,255,.85);background:radial-gradient(circle at 50% 35%,var(--cc,#2b3a33),#0b0e0d 75%)}
+
+/* ---------- MODAL ---------- */
+.modal{position:fixed;inset:0;z-index:60;display:none;background:rgba(3,4,4,.78);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);overflow-y:auto;padding:40px 16px}
+.modal.on{display:block;animation:fade .3s}
+.mbox{max-width:980px;margin:0 auto;background:linear-gradient(180deg,#141917,#0e1110);border:1px solid var(--line2);border-radius:22px;overflow:hidden;position:relative;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+.mclose{position:absolute;top:14px;right:14px;z-index:3;width:40px;height:40px;border-radius:50%;border:1px solid var(--line2);background:rgba(8,9,10,.7);font-size:20px}
+.mtop{display:grid;grid-template-columns:260px 1fr;gap:28px;padding:28px;position:relative}
+.mtop::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 0% 0%,var(--mc,rgba(47,191,113,.18)),transparent 70%);opacity:.6;pointer-events:none}
+.mimg{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:16px;border:1px solid var(--line2);background:#1b201e;position:relative}
+.mtop h2{font:900 34px/1.05 var(--serif);margin:4px 0 6px}
+.mtop .alias{color:var(--steel);font-size:15px}
+.mtop .desc{color:#cfd6d2;margin:16px 0 0}
+.mbody{padding:0 28px 30px}
+.where{background:linear-gradient(90deg,var(--gdeep),transparent);border:1px solid rgba(47,191,113,.35);border-radius:14px;padding:16px 18px;margin-top:22px}
+.where b{display:block;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--green);margin-bottom:6px}
+
+/* ---------- FLOW (percorso del personaggio) ---------- */
+.flow{position:relative;margin:8px 0 0 6px;padding-left:30px}
+.flow::before{content:"";position:absolute;left:11px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--steel),var(--green))}
+.step{position:relative;display:grid;grid-template-columns:52px 1fr;gap:14px;padding:8px 0 16px}
+.step::before{content:"";position:absolute;left:-25px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--steel)}
+.step.s::before{background:var(--green);border-color:var(--green);box-shadow:0 0 10px var(--glow)}
+.step img,.step .mini{width:52px;aspect-ratio:2/3;object-fit:cover;border-radius:7px;background:#1b201e}
+.step .t{font-weight:600;font-size:14.5px}
+.step .t small{color:var(--muted);font-weight:500;margin-left:6px}
+.step .x{color:#c4ccc8;font-size:14px;margin-top:3px}
+.step .ns{display:inline-block;font-size:11px;color:var(--warn);border:1px solid rgba(224,177,58,.4);border-radius:5px;padding:1px 6px;margin-left:8px;vertical-align:1px}
+.step.final::before{width:20px;height:20px;left:-29px;background:var(--green);border-color:#bff5d6;box-shadow:0 0 22px var(--green)}
+.step.final .t{font:700 17px/1.2 var(--serif);color:var(--green)}
+
+/* ---------- POST-CREDIT ---------- */
+.pcgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:16px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:90px;transition:.3s}
+.pc.flash{border-color:var(--green);box-shadow:0 0 0 3px rgba(47,191,113,.25)}
+.pc .pimg{position:relative;aspect-ratio:16/8;background:#141917;overflow:hidden;cursor:zoom-in}
+.pc .pimg img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.pc .pimg::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(18,22,21,1))}
+.pc .src{position:absolute;left:14px;top:12px;z-index:1;font:700 10.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:5px 9px;border-radius:6px;background:rgba(8,9,10,.8);border:1px solid var(--line2)}
+.pc .pt{padding:0 18px;margin-top:-6px;position:relative;font:700 17px/1.25 var(--serif)}
+.pc .pw{padding:8px 18px 0;color:#c9d1cd;font-size:14px}
+.pc .py{margin:12px 18px 18px;padding:10px 12px;border-radius:10px;background:var(--gdeep);border:1px solid rgba(47,191,113,.25);font-size:13.5px;color:#d6efe0}
+.pc .py b{color:var(--green)}
+.era{font:600 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--steel);margin:34px 0 14px;display:flex;align-items:center;gap:12px}
+.era::after{content:"";flex:1;height:1px;background:var(--line)}
+
+/* ---------- SVG MAPS ---------- */
+.mapbox{background:radial-gradient(800px 400px at 70% 50%,rgba(47,191,113,.07),transparent 70%),var(--bg2);border:1px solid var(--line);border-radius:20px;padding:14px;overflow-x:auto}
+.mapbox svg{display:block;min-width:900px;width:100%;height:auto}
+.mapbox text{font-family:var(--sans)}
+.node{cursor:pointer}
+.node:hover rect{stroke:var(--green)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:12.5px;color:var(--muted);margin:12px 4px 0}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:18px;height:3px;border-radius:2px}
+
+/* ---------- CAST / UNSEEN ---------- */
+.unseen{position:relative;border-radius:22px;padding:28px;border:1px solid rgba(47,191,113,.4);overflow:hidden;
+  background:radial-gradient(700px 300px at 100% 0%,rgba(47,191,113,.16),transparent 70%),linear-gradient(180deg,#0f1513,#0b0e0d)}
+.unseen h3{font:900 26px/1.1 var(--serif);margin:0 0 6px}
+.ugrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:14px;margin-top:20px}
+.ucard{display:flex;gap:14px;background:rgba(8,9,10,.6);border:1px solid var(--line2);border-radius:16px;padding:14px;cursor:pointer;transition:.2s}
+.ucard:hover{border-color:var(--green)}
+.ucard .uimg{width:84px;height:108px;border-radius:12px;object-fit:cover;object-position:top;flex:none;background:#1b201e}
+.ucard .ph{position:static;width:84px;height:108px;border-radius:12px;font-size:30px;flex:none}
+.ucard b{font:700 16px/1.2 var(--serif);display:block}
+.ucard .ua{font-size:12.5px;color:var(--steel);margin:2px 0 6px}
+.ucard p{margin:0;font-size:13.5px;color:#c4ccc8}
+.reason{display:inline-block;margin-top:8px;font-size:11.5px;font-weight:600;color:var(--warn)}
+.castgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:12px}
+.cast{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;cursor:pointer;transition:.2s}
+.cast:hover{border-color:var(--line2)}
+.cast .av{width:54px;height:54px}
+.cast .ph{position:static;width:54px;height:54px;border-radius:50%;font-size:20px;flex:none}
+.cast b{display:block;font-size:14px}
+.cast span{display:block;font-size:12px;color:var(--muted)}
+.cast em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em}
+.cast em.c{color:var(--green)} .cast em.p{color:var(--warn)} .cast em.n{color:#ff8a65}
+.teamh{font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--steel);margin:26px 0 12px}
+.myst{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:14px}
+.mq{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;position:relative;overflow:hidden}
+.mq .num{position:absolute;right:14px;top:4px;font:900 64px/1 var(--serif);color:rgba(47,191,113,.08)}
+.mq b{font:700 17px/1.3 var(--serif);display:block;margin-bottom:8px}
+.mq p{margin:0;color:var(--muted);font-size:14px}
+.subnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px}
+
+/* ---------- LIGHTBOX ---------- */
+.lb{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:30px;flex-direction:column;gap:14px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:min(1100px,96vw);max-height:80vh;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.8)}
+.lb p{color:var(--steel);margin:0}
+.note{font-size:12.5px;color:var(--dim);margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
+.empty{color:var(--muted);padding:30px;text-align:center;border:1px dashed var(--line2);border-radius:14px}
+
+@media (max-width:820px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:40px;gap:24px}
+  .dhead{grid-template-columns:62px 1fr auto;gap:12px;padding:12px}
+  .dhead .ord{display:none}
+  .poster{width:62px}
+  .dtitle{font-size:16px}
+  .why{display:none}
+  .dinner{padding:4px 14px 20px}
+  .mtop{grid-template-columns:1fr;padding:22px}
+  .mimg{max-width:240px}
+  .mbody{padding:0 18px 24px}
+  .fgrid{grid-template-columns:repeat(auto-fill,minmax(min(130px,100%),1fr));gap:12px}
+  .cgrid{grid-template-columns:repeat(auto-fill,minmax(min(140px,100%),1fr));gap:12px}
+  .pcgrid{grid-template-columns:1fr}
+  .seen .txt{display:none}
+}
+
+/* ---------- SYNC ---------- */
+.sync{grid-column:1/-1;justify-self:start;background:none;border:0;padding:4px 2px;font-size:13px;font-weight:600;color:var(--green);text-align:left}
+.sync:hover{text-decoration:underline}
+.syncbox{padding:30px 28px}
+.syncbox h2{font:900 28px/1.1 var(--serif);margin:6px 0 10px}
+.syncbox p{color:#cfd6d2;margin:0 0 14px}
+.linkrow{display:flex;gap:8px;margin:6px 0 10px}
+.linkrow input{flex:1;min-width:0;background:var(--bg2);border:1px solid var(--line2);border-radius:12px;padding:12px 14px;color:var(--text);font:16px var(--sans)}
+.btn{background:var(--green);color:#03130a;border:0;border-radius:12px;padding:12px 18px;font-weight:700;font-size:14px;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--muted);border:1px solid var(--line2)}
+.btn.warn{background:#5a1a1a;color:#ffd9d9}
+.okmsg{font-size:13px;color:var(--green);min-height:20px}
+
+/* ---------- MAPPE VERSIONE TELEFONO ---------- */
+.tab .sm,.phone{display:none}
+@media (max-width:700px){.phone{display:inline}.desk{display:none}}
+.cm{position:relative;padding:4px 0 0 22px}
+.cm::before{content:"";position:absolute;left:8px;top:18px;bottom:60px;width:2px;
+  background:repeating-linear-gradient(180deg,var(--green) 0 6px,transparent 6px 12px);background-size:2px 24px;animation:flow 1.4s linear infinite;opacity:.7}
+@keyframes flow{from{background-position:0 0}to{background-position:0 24px}}
+.cm-g{position:relative;border:1px solid color-mix(in srgb,var(--gc) 55%,transparent);border-radius:16px;background:#0f1312;padding:14px 14px 12px;margin:0 0 14px}
+.cm-g::before{content:"";position:absolute;left:-19px;top:20px;width:10px;height:10px;border-radius:50%;background:var(--gc);box-shadow:0 0 10px var(--gc)}
+.cm-h b{display:block;color:var(--gc);font-size:13px;letter-spacing:.18em}
+.cm-h span{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.cm-m{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 6px;margin:14px 0 10px}
+.cm-p{background:none;border:0;padding:0;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11.5px;color:#c9d1cd;text-align:center;line-height:1.2}
+.cm-p img,.cm-p .ph{width:54px;height:54px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--gc);font-size:16px;background-color:#1b201e}
+.cm-e{color:var(--gc);font-size:12.5px;font-weight:600}
+.cm-doom{position:relative;display:flex;align-items:center;gap:16px;margin:6px 0 0 -22px;padding:18px;border-radius:20px;border:1px solid var(--green);
+  background:radial-gradient(260px 160px at 20% 50%,rgba(47,191,113,.28),transparent 70%),#0b0e0d;box-shadow:0 0 40px -10px var(--glow);cursor:pointer}
+.cm-doom img,.cm-doom .ph{width:86px;height:86px;border-radius:50%;object-fit:cover;object-position:top;border:3px solid var(--green);flex:none;font-size:24px}
+.cm-doom b{display:block;font:900 22px/1.1 var(--serif)}
+.cm-doom span{display:block;font-size:12.5px;color:var(--muted);margin-top:3px}
+.cm-doom em{display:block;font-style:normal;color:var(--green);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-top:8px}
+.ch-sec{font:600 11.5px/1.3 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--steel);margin:4px 0 10px}
+.ch-sec.dd{color:var(--green);margin-top:22px}
+.ch-r{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#121615;border:1px solid color-mix(in srgb,var(--k) 45%,transparent);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.ch-r>i{width:9px;height:9px;border-radius:50%;background:var(--k);flex:none;box-shadow:0 0 8px var(--k)}
+.ch-r>span{flex:1;min-width:0}
+.ch-r b{display:block;font-size:14px;font-weight:600}
+.ch-r small{display:block;font-size:12.5px;color:var(--muted);margin-top:1px}
+.ch-r em{font-style:normal;font-size:11.5px;color:var(--k);font-weight:600;flex:none;max-width:38%;text-align:right}
+.ch-dd{position:relative;padding-left:18px}
+.ch-dd::before{content:"";position:absolute;left:5px;top:8px;bottom:40px;width:2px;background:linear-gradient(var(--green2),var(--green));box-shadow:0 0 8px var(--glow)}
+.ch-end{margin:10px 0 0 -18px;padding:22px 16px;border-radius:18px;text-align:center;background:linear-gradient(180deg,#1d8f52,#0f2a1b);border:1px solid var(--green);box-shadow:0 0 40px -8px var(--glow)}
+.ch-end b{display:block;font:900 30px/1 var(--serif);letter-spacing:.04em}
+.ch-end span{display:block;font-size:12px;letter-spacing:.16em;color:#bff5d6;margin-top:8px;text-transform:uppercase}
+
+@media (hover:none){
+  .fcard:hover,.ccard:hover,.xcard:hover{transform:none;box-shadow:none}
+  .shot:hover img{transform:none}
+}
+
+/* ---------- TELEFONO ---------- */
+@media (max-width:640px){
+  html{overflow-x:clip}
+  body{font-size:15px}
+  .wrap{padding:0 max(16px,env(safe-area-inset-left))}
+  .hero .wrap{padding-top:calc(22px + env(safe-area-inset-top));padding-bottom:22px;gap:18px}
+  .kicker{font-size:10.5px;letter-spacing:.24em}
+  .hero h1{font-size:50px;margin:12px 0 10px}
+  .hero p.lead{font-size:15px}
+  .stats{gap:10px}
+  .stat{padding:12px 14px}
+  .stat.big{gap:14px}
+  .stat .n{font-size:28px}
+  .stat .l{font-size:10.5px;letter-spacing:.1em}
+  .ring{width:62px;height:62px}
+
+  /* barra delle schede in basso, come un'app */
+  .tabs{position:fixed;top:auto;bottom:0;left:0;right:0;border-bottom:0;border-top:1px solid var(--line2);background:rgba(8,9,10,.94);padding-bottom:env(safe-area-inset-bottom)}
+  .tabs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:0;overflow:visible}
+  .tab{display:flex;flex-direction:column;align-items:center;gap:4px;padding:9px 2px 10px;font-size:10.5px;letter-spacing:.05em;border-bottom:0;border-top:2px solid transparent;margin-top:-1px}
+  .tab.on{border-top-color:var(--green)}
+  .tab b{margin:0;font-size:15px;line-height:1}
+  .tab .lg{display:none}.tab .sm{display:inline}
+  .page{padding:26px 0 calc(96px + env(safe-area-inset-bottom))}
+
+  .sh{margin-bottom:16px}
+  .sh h2{font-size:25px}
+  .h3{font-size:18px;margin-top:34px}
+  .seg button{padding:9px 13px}
+  .toolbar{gap:10px}
+  .toolbar .chips,.subnav{flex-wrap:nowrap;overflow-x:auto;margin-left:-16px;margin-right:-16px;padding:0 16px 2px;scrollbar-width:none}
+  .toolbar .chips::-webkit-scrollbar,.subnav::-webkit-scrollbar{display:none}
+  .chip{flex:none;padding:9px 14px}
+  .subnav{margin-bottom:22px}
+  .search{width:100%;min-width:0;font-size:16px}
+
+  .dhead{grid-template-columns:58px minmax(0,1fr) auto;gap:12px;padding:12px}
+  .poster{width:58px}
+  .dtitle{font-size:16px}
+  .meta{font-size:12px;gap:6px}
+  .tag{font-size:11px;padding:2px 8px}
+  .dinner{padding:2px 14px 18px}
+  .gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:16px -14px 4px;padding:0 14px;scrollbar-width:none}
+  .gal::-webkit-scrollbar{display:none}
+  .gal .shot{flex:0 0 86%;scroll-snap-align:center}
+  .story p{font-size:15px}
+  .pchip{font-size:12.5px}
+
+  .unseen{padding:20px 14px;border-radius:18px}
+  .unseen h3{font-size:22px}
+  .ucard{padding:12px;gap:12px}
+  .ucard .uimg,.ucard .ph{width:72px;height:94px}
+  .ucard p{font-size:13.5px}
+  .mapbox{padding:0;border:0;background:none;overflow:visible}
+
+  .modal{padding:0;background:var(--bg)}
+  .mbox{border-radius:0;border:0;min-height:100%;box-shadow:none}
+  .mclose{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;background:rgba(8,9,10,.85)}
+  .mtop{padding:calc(14px + env(safe-area-inset-top)) 16px 16px;gap:16px}
+  .mimg{max-width:none;aspect-ratio:4/3;border-radius:14px}
+  .mtop h2{font-size:28px}
+  .mbody{padding:0 16px calc(32px + env(safe-area-inset-bottom))}
+  .flow{padding-left:26px;margin-left:2px}
+  .step{grid-template-columns:44px minmax(0,1fr);gap:12px}
+  .step img,.step .mini{width:44px}
+  .syncbox{padding:calc(54px + env(safe-area-inset-top)) 18px 30px}
+  .lb{padding:16px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="wrap">
+    <div>
+      <div class="kicker">Il dossier della Saga del Multiverso</div>
+      <h1><span>Avengers</span>Doomsday</h1>
+      <p class="lead">Tutto quello che serve per arrivare in sala preparati: i titoli da vedere, le scene dopo i titoli che contano, dove abbiamo lasciato ogni eroe e chi sono i volti nuovi.</p>
+    </div>
+    <div class="stats">
+      <div class="stat big">
+        <svg class="ring" viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="7"/><circle id="ringArc" cx="40" cy="40" r="34" fill="none" stroke="#2fbf71" stroke-width="7" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="213.6" transform="rotate(-90 40 40)" style="transition:stroke-dashoffset .8s;filter:drop-shadow(0 0 6px rgba(47,191,113,.6))"/><text id="ringTxt" x="40" y="46" text-anchor="middle" fill="#e7ece9" font-size="18" font-weight="700" font-family="Cinzel,serif">0</text></svg>
+        <div style="flex:1">
+          <div class="n" id="ddCount">0<small> / 17</small></div>
+          <div class="l">titoli della lista Marvel visti</div>
+          <div class="bar"><i id="ddBar" style="width:0"></i></div>
+        </div>
+      </div>
+      <div class="stat"><div class="n" id="countdown">–</div><div class="l" id="countdownL">giorni all'uscita</div></div>
+      <div class="stat"><div class="n" id="allCount">–</div><div class="l">film e serie visti in tutto</div></div>
+      <button class="sync" id="syncBtn">Porta le tue spunte su un altro dispositivo →</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs"><div class="wrap">
+  <button class="tab on" data-tab="doomsday"><b>I</b><span>Doomsday</span></button>
+  <button class="tab" data-tab="verso"><b>II</b><span class="lg">Verso Doomsday</span><span class="sm">Verso</span></button>
+  <button class="tab" data-tab="film"><b>III</b><span class="lg">I film</span><span class="sm">Film</span></button>
+  <button class="tab" data-tab="pers"><b>IV</b><span class="lg">I personaggi</span><span class="sm">Personaggi</span></button>
+</div></nav>
+
+<!-- =============================== I · DOOMSDAY -->
+<section class="page on" id="p-doomsday"><div class="wrap">
+  <div class="sh">
+    <div><div class="kicker">La lista ufficiale</div><h2>I titoli da vedere prima di Doomsday</h2>
+      <p>I 15 titoli scelti dalla Marvel, più VisionQuest e Spider-Man: Brand New Day. Il numero indica l'ordine di visione consigliato. Apri una scheda per la trama completa, le immagini e i personaggi chiave.</p></div>
+    <div class="seg" id="ddMode"><button class="on" data-m="thread">Per filone</button><button data-m="order">Ordine Marvel</button></div>
+  </div>
+  <div id="ddList"></div>
+  <h3 class="h3"><span class="dot" style="color:var(--steel);background:var(--steel)"></span>Da aggiungere se hai tempo</h3>
+  <p class="sub">Non sono nella lista ufficiale, ma spiegano personaggi e scene che ritroverai.</p>
+  <div class="extras" id="extras"></div>
+</div></section>
+
+<!-- =============================== II · VERSO DOOMSDAY -->
+<section class="page" id="p-verso"><div class="wrap">
+  <div class="sh"><div><div class="kicker">Il raccordo</div><h2>Verso Doomsday</h2>
+    <p>Le scene dopo i titoli che collegano tutto, dove abbiamo lasciato i personaggi e chi sono i volti che non hai ancora incontrato.</p></div></div>
+  <div class="subnav">
+    <button class="chip" data-go="v-unseen">Mai visti</button>
+    <button class="chip" data-go="v-conv">Mappa di convergenza</button>
+    <button class="chip" data-go="v-chain">Mappa dei post-credit</button>
+    <button class="chip" data-go="v-pc">Tutte le scene post-credit</button>
+    <button class="chip" data-go="v-cast">Il cast e dove li abbiamo lasciati</button>
+    <button class="chip" data-go="v-myst">I misteri</button>
+  </div>
+
+  <div id="v-unseen" class="unseen"></div>
+
+  <h3 class="h3" id="v-conv"><span class="dot" style="color:var(--green);background:var(--green)"></span>Tre universi, una minaccia</h3>
+  <p class="sub">Doomsday si apre 14 mesi dopo Thunderbolts*, mentre il multiverso collassa. <span class="desk">Clicca</span><span class="phone">Tocca</span> un volto per aprire il suo percorso.</p>
+  <div class="mapbox" id="convMap"></div>
+
+  <h3 class="h3" id="v-chain"><span class="dot" style="color:var(--gold);background:var(--gold)"></span>Mappa dei post-credit</h3>
+  <p class="sub"><span class="desk">Ogni scena a sinistra apre la storia a destra. Le linee verdi portano dritte a Doomsday. Clicca una scena per leggerla.</span><span class="phone">Prima le scene che hanno aperto le saghe precedenti, poi quelle che portano dritte a Doomsday. Tocca una scena per leggerla.</span></p>
+  <div class="mapbox" id="chainMap"></div>
+  <div class="legend"><span><i style="background:#8a949a"></i>Saga dell'Infinito</span><span><i style="background:var(--gold)"></i>Saga del Multiverso</span><span><i style="background:var(--green)"></i>Collegamento diretto a Doomsday</span></div>
+
+  <h3 class="h3" id="v-pc"><span class="dot" style="color:var(--green);background:var(--green)"></span>Tutte le scene post-credit utili</h3>
+  <p class="sub">In ordine di uscita. Le ultime, del 2026, sono il collegamento più diretto con il film.</p>
+  <div id="pcList"></div>
+
+  <h3 class="h3" id="v-cast"><span class="dot" style="color:var(--green);background:var(--green)"></span>Il cast di Doomsday</h3>
+  <p class="sub">Clicca su un personaggio per vedere tutto il suo percorso fino a qui.</p>
+  <div class="toolbar"><div class="seg" id="castMode"><button class="on" data-m="all">Tutti</button><button data-m="c">Confermati</button><button data-m="p">Probabili</button></div></div>
+  <div id="castList"></div>
+
+  <h3 class="h3" id="v-myst"><span class="dot" style="color:var(--green);background:var(--green)"></span>Cinque domande da portare al cinema</h3>
+  <div class="myst" id="myst"></div>
+</div></section>
+
+<!-- =============================== III · FILM -->
+<section class="page" id="p-film"><div class="wrap">
+  <div class="sh"><div><div class="kicker">L'archivio</div><h2>Tutte le storie</h2>
+    <p>MCU fase per fase, le serie collegate, la saga X-Men, Deadpool e i Fantastici Quattro. Tocca un titolo per il sunto; il cerchio in alto a destra segna se l'hai visto.</p></div></div>
+  <div class="toolbar">
+    <div class="chips" id="fFilters"></div>
+    <input class="search" id="fSearch" placeholder="Cerca un titolo…">
+  </div>
+  <div id="fGrid"></div>
+</div></section>
+
+<!-- =============================== IV · PERSONAGGI -->
+<section class="page" id="p-pers"><div class="wrap">
+  <div class="sh"><div><div class="kicker">Le persone dietro le maschere</div><h2>I personaggi</h2>
+    <p>Per ognuno: chi è, il percorso film per film e dove lo lasciamo prima di Doomsday.</p></div></div>
+  <div class="toolbar">
+    <div class="chips" id="cFilters"></div>
+    <input class="search" id="cSearch" placeholder="Cerca un personaggio…">
+  </div>
+  <div id="cGrid"></div>
+</div></section>
+
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+<div class="lb" id="lb"><img id="lbImg" alt=""><p id="lbCap"></p></div>
+
+<script src="app/images.js"></script>
+<script src="app/data-works.js"></script>
+<script src="app/data-chars.js"></script>
+<script src="app/data-doomsday.js"></script>
+<script>
+(function(){
+'use strict';
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const W={}; WORKS.forEach(w=>W[w.id]=w);
+const C={}; CHARS.forEach(c=>C[c.id]=c);
+const TH={}; THREADS.forEach(t=>TH[t.id]=t);
+const DD={}; DOOMSDAY.forEach(d=>DD[d.id]=d);
+const PC={}; POSTCREDITS.forEach(p=>PC[p.id]=p);
+const CASTM={}; CAST.forEach(x=>CASTM[x.c]=x);
+const LOCAL_ALIAS={loki:'loki-1'};
+const NO_LOCAL=new Set(['secret-invasion','daredevil-ba']);
+
+// ---------------- seen state ----------------
+const KEY='doomsday-dossier-seen-v1';
+// online ognuno parte da zero; la copia locale sul PC tiene le spunte predefinite
+const USE_DEFAULTS=location.protocol==='file:';
+let seen={}; try{seen=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const isSeen=id=>id in seen?seen[id]:(USE_DEFAULTS&&!!(W[id]&&W[id].seen));
+const saveSeen=()=>{try{localStorage.setItem(KEY,JSON.stringify(seen))}catch(e){}};
+function toggleSeen(id){seen[id]=!isSeen(id);saveSeen();refreshSeen()}
+// codice compatto delle spunte: un bit per titolo, in esadecimale
+function seenCode(){
+  const bits=WORKS.map(w=>isSeen(w.id)?1:0); while(bits.length%4)bits.push(0);
+  let h=''; for(let i=0;i<bits.length;i+=4)h+=(bits[i]*8+bits[i+1]*4+bits[i+2]*2+bits[i+3]).toString(16);
+  return h;
+}
+function applyCode(h){
+  if(!/^[0-9a-f]+$/i.test(h))return false;
+  const next={};
+  WORKS.forEach((w,i)=>{const d=parseInt(h[i>>2]||'0',16);next[w.id]=!!(d&(8>>(i%4)))});
+  seen=next; saveSeen(); return true;
+}
+(function importFromLink(){
+  const m=location.search.match(/[?&]s=([0-9a-fA-F]+)/); if(!m)return;
+  if(applyCode(m[1])){try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}}
+})();
+
+// ---------------- images ----------------
+const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const initials=n=>n.replace(/[«»"']/g,'').split(/\s+/).filter(Boolean).slice(0,2).map(x=>x[0]).join('').toUpperCase();
+function url(key){return key&&IMG[key]?IMG_BASE+IMG[key]:null}
+window.__imgFail=function(el){
+  const loc=el.getAttribute('data-local');
+  if(loc&&!el.dataset.tried){el.dataset.tried=1;el.src=loc;return}
+  const ph=document.createElement('div');ph.className='ph '+(el.getAttribute('data-phc')||'');
+  ph.style.cssText=el.style.cssText; ph.setAttribute('style',(el.getAttribute('style')||'')+';--cc:'+(el.getAttribute('data-color')||'#2b3a33'));
+  ph.textContent=el.getAttribute('data-ini')||'';
+  if(el.classList.contains('av')){ph.style.width=getComputedStyle(el).width;ph.style.height=getComputedStyle(el).height;ph.style.borderRadius='50%';ph.style.fontSize='13px';ph.style.flex='none';ph.style.position='static'}
+  if(el.classList.contains('poster')||el.classList.contains('mini')){ph.style.aspectRatio='2/3';ph.style.borderRadius='8px';ph.style.fontSize='18px';ph.style.position='static'}
+  el.replaceWith(ph);
+};
+function posterSrc(id){
+  const on=url('poster/'+id);
+  const loc=NO_LOCAL.has(id)?'':'img/poster/'+(LOCAL_ALIAS[id]||id)+'.jpg';
+  if(id==='endgame-encore'||id==='loki') return {src:loc,local:''};
+  return on?{src:on,local:loc}:{src:loc,local:''};
+}
+function poster(id,cls='poster',extra=''){
+  const p=posterSrc(id), w=W[id]||{t:id};
+  return `<img class="${cls}" src="${esc(p.src)}" data-local="${esc(p.local)}" data-ini="${esc(initials(w.t))}" alt="${esc(w.t)}" loading="lazy" referrerpolicy="no-referrer" onerror="__imgFail(this)" ${extra}>`;
+}
+function charImg(c,cls,extra=''){
+  const u=c.img?url(c.img):null;
+  if(!u) return `<div class="ph ${cls}" style="--cc:${c.color}">${esc(initials(c.n))}</div>`;
+  return `<img class="${cls}" src="${esc(u)}" data-ini="${esc(initials(c.n))}" data-color="${c.color}" style="--cc:${c.color}" alt="${esc(c.n)}" loading="lazy" referrerpolicy="no-referrer" onerror="__imgFail(this)" ${extra}>`;
+}
+function sceneImg(key,alt){
+  const u=url(key)||'';
+  return `<img src="${esc(u)}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer" onerror="__imgFail(this)" data-ini="">`;
+}
+
+// ---------------- hero ----------------
+(function hero(){
+  const p=posterSrc('doomsday'); $('#heroBg').style.backgroundImage=`url("${p.src}"),url("${p.local}")`;
+  const d=Math.ceil((new Date(DOOMSDAY_RELEASE)-new Date())/864e5);
+  if(d>0){$('#countdown').textContent=d;$('#countdownL').textContent=d===1?'giorno all\'uscita in Italia':'giorni all\'uscita in Italia (16 dic.)'}
+  else{$('#countdown').textContent='In sala';$('#countdownL').textContent='dal 16 dicembre 2026'}
+})();
+function refreshStats(){
+  const n=DOOMSDAY.filter(d=>isSeen(d.id)).length, tot=DOOMSDAY.length;
+  $('#ddCount').innerHTML=n+'<small> / '+tot+'</small>';
+  $('#ddBar').style.width=(n/tot*100)+'%';
+  $('#ringArc').style.strokeDashoffset=213.6*(1-n/tot);
+  $('#ringTxt').textContent=Math.round(n/tot*100)+'%';
+  $('#allCount').innerHTML=WORKS.filter(w=>isSeen(w.id)).length+'<small> / '+WORKS.length+'</small>';
+}
+
+// ---------------- tabs ----------------
+function showTab(t){
+  $$('.tab').forEach(b=>b.classList.toggle('on',b.dataset.tab===t));
+  $$('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+t));
+  const phone=matchMedia('(max-width:640px)').matches;
+  const top=$('#p-'+t).getBoundingClientRect().top+window.scrollY-(phone?0:$('.tabs').offsetHeight);
+  window.scrollTo({top:Math.min(window.scrollY,Math.max(0,top)),behavior:'smooth'});
+  try{history.replaceState(null,'','#'+t)}catch(e){}
+}
+$$('.tab').forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+
+// ---------------- seen button ----------------
+const seenBtn=id=>`<button class="seen ${isSeen(id)?'on':''}" data-seen="${id}" title="Segna come visto"><span class="box">${isSeen(id)?'✓':''}</span><span class="txt">${isSeen(id)?'Visto':'Da vedere'}</span></button>`;
+document.addEventListener('click',e=>{
+  const s=e.target.closest('[data-seen]'); if(s){e.stopPropagation();toggleSeen(s.dataset.seen);return}
+  const c=e.target.closest('[data-char]'); if(c){e.stopPropagation();openChar(c.dataset.char);return}
+  const w=e.target.closest('[data-work]'); if(w){e.stopPropagation();openWork(w.dataset.work);return}
+  const z=e.target.closest('[data-zoom]'); if(z){e.stopPropagation();zoom(z.querySelector('img'),z.dataset.zoom);return}
+  const p=e.target.closest('[data-pc]'); if(p){e.stopPropagation();goPc(p.dataset.pc);return}
+  const g=e.target.closest('[data-go]'); if(g){document.getElementById(g.dataset.go).scrollIntoView({behavior:'smooth',block:'start'});return}
+});
+function refreshSeen(){
+  $$('[data-seen]').forEach(b=>{const on=isSeen(b.dataset.seen);b.classList.toggle('on',on);b.querySelector('.box').textContent=on?'✓':'';const t=b.querySelector('.txt');if(t)t.textContent=on?'Visto':'Da vedere'});
+  $$('.fcard').forEach(f=>f.classList.toggle('isseen',isSeen(f.dataset.work)));
+  refreshStats(); renderUnseen(); renderCast(); if(curFilter==='todo')renderFilms();
+}
+
+// ======================================================= I · DOOMSDAY
+let ddMode='thread';
+function ddCard(d){
+  const w=W[d.id], th=TH[d.thread];
+  const chars=(d.chars||[]).filter(id=>C[id]).map(id=>{const c=C[id];return `<button class="pchip" data-char="${id}">${charImg(c,'av')}${esc(c.n)}</button>`}).join('');
+  const pcs=(d.pcs||[]).map(id=>{const p=PC[id];return `<div class="pcm" data-pc="${id}" style="cursor:pointer"><div><b>${esc(p.title)}</b><span>${esc(p.what.length>150?p.what.slice(0,148)+'…':p.what)}</span></div></div>`}).join('');
+  return `<article class="dcard" id="dd-${d.id}">
+    <div class="dhead">
+      <div class="ord">${String(d.order).padStart(2,'0')}</div>
+      ${poster(d.id)}
+      <div>
+        <h3 class="dtitle">${esc(w.t)}</h3>
+        <div class="meta"><span>${w.y}${w.k==='serie'?' · serie':''}</span><span class="tag" style="color:${th.color};border-color:${th.color}55"><i style="background:${th.color}"></i>${esc(th.name)}</span><span>n. ${d.order} nell'ordine Marvel</span></div>
+        <p class="why">${esc(d.why)}</p>
+      </div>
+      <div class="dright">${seenBtn(d.id)}<span class="chev">▾</span></div>
+    </div>
+    <div class="dbody"><div><div class="dinner">
+      <div class="gal">${(d.scenes||[]).map(([k,cap])=>`<figure class="shot" data-zoom="${esc(cap)}">${sceneImg(k,cap)}<figcaption>${esc(cap)}</figcaption></figure>`).join('')}</div>
+      <div class="lbl">La storia</div>
+      <div class="story">${d.long.map(p=>`<p>${esc(p)}</p>`).join('')}</div>
+      <div class="lbl">Perché conta per Doomsday</div>
+      <p style="margin:0;color:#d6efe0">${esc(d.why)} ${esc(w.c)}</p>
+      <div class="lbl">Personaggi chiave</div>
+      <div class="people">${chars}</div>
+      ${pcs?`<div class="lbl">Scene dopo i titoli da ricordare</div><div class="pcmini">${pcs}</div>`:''}
+    </div></div></div>
+  </article>`;
+}
+function renderDD(){
+  let html='';
+  if(ddMode==='thread'){
+    THREADS.forEach(t=>{
+      const items=DOOMSDAY.filter(d=>d.thread===t.id).sort((a,b)=>a.order-b.order); if(!items.length)return;
+      html+=`<h3 class="h3"><span class="dot" style="color:${t.color};background:${t.color}"></span>${esc(t.name)}</h3><p class="sub">${esc(t.sub)}</p><div class="dlist">${items.map(ddCard).join('')}</div>`;
+    });
+  } else {
+    html=`<div class="dlist">${[...DOOMSDAY].sort((a,b)=>a.order-b.order).map(ddCard).join('')}</div>`;
+  }
+  $('#ddList').innerHTML=html;
+  $$('.dhead').forEach(h=>h.onclick=()=>h.parentElement.classList.toggle('open'));
+}
+$$('#ddMode button').forEach(b=>b.onclick=()=>{ddMode=b.dataset.m;$$('#ddMode button').forEach(x=>x.classList.toggle('on',x===b));renderDD()});
+$('#extras').innerHTML=EXTRA_WATCH.map(x=>{const w=W[x.id];return `<div class="xcard" data-work="${x.id}">${poster(x.id,'')}<div><b>${esc(w.t)}</b><span>${esc(x.why)}</span></div></div>`}).join('');
+
+// ======================================================= II · VERSO
+function appearances(c){return [...new Set((c.path||[]).map(p=>p[0]))]}
+function seenChar(c){return appearances(c).some(isSeen)}
+function lastSeen(c){const a=(c.path||[]).filter(p=>isSeen(p[0]));return a.length?W[a[a.length-1][0]].t:null}
+function renderUnseen(){
+  const none=!WORKS.some(w=>isSeen(w.id));
+  const list=CAST.map(x=>C[x.c]).filter(c=>c&&(c.newChar||(!none&&!seenChar(c))));
+  const cards=list.map(c=>{
+    const cs=CASTM[c.id], ap=appearances(c);
+    const reason=c.newChar?'Personaggio nuovo: debutta in Doomsday':('Compare solo in: '+ap.map(id=>W[id].t).join(', '));
+    return `<div class="ucard" data-char="${c.id}">${charImg(c,'uimg')}<div><b>${esc(c.n)}</b><div class="ua">${esc([c.a,cs&&cs.actor].filter(Boolean).join(' · '))} · <span style="color:${cs.st==='c'?'var(--green)':'var(--warn)'}">${cs.st==='c'?'confermato':'probabile'}</span></div><p>${esc(c.who)}</p><span class="reason">${esc(reason)}</span></div></div>`;
+  }).join('');
+  $('#v-unseen').innerHTML=`<div class="kicker">La finestra sui volti nuovi</div><h3 style="margin-top:12px">I personaggi di Doomsday che non hai mai visto</h3>
+    <p class="sub" style="margin:0">${none?'Non hai ancora segnato nessun titolo come visto. Spunta quelli che conosci (nella scheda Film o nella lista Doomsday) e qui compariranno solo i personaggi che non hai mai incontrato. Intanto, ecco i volti del tutto nuovi.':'Calcolato sui titoli che hai segnato come visti: se ne spunti altri, la lista si aggiorna. Magneto, Xavier, Ciclope, Thor, Loki e gli altri volti noti li trovi nel cast più in basso.'}</p>
+    ${list.length?`<div class="ugrid">${cards}</div>`:'<div class="empty" style="margin-top:18px">Conosci già tutti i personaggi annunciati.</div>'}`;
+}
+let castMode='all';
+function renderCast(){
+  const teams=[...new Set(CAST.map(x=>x.team))];
+  let html='';
+  teams.forEach(t=>{
+    const items=CAST.filter(x=>x.team===t&&(castMode==='all'||x.st===castMode)); if(!items.length)return;
+    html+=`<div class="teamh">${esc(t)}</div><div class="castgrid">${items.map(x=>{const c=C[x.c]; if(!c)return'';
+      const ls=lastSeen(c), never=c.newChar||!seenChar(c);
+      const status=x.st==='c'?'<em class="c">CONFERMATO</em>':'<em class="p">PROBABILE</em>';
+      const sub=never?'<em class="n">MAI VISTO</em>':(ls?'Ultima volta: '+esc(ls):'');
+      return `<div class="cast" data-char="${c.id}" title="${esc(x.note||c.where)}">${charImg(c,'av')}<div><b>${esc(c.n)}</b><span>${esc(x.actor||c.a||'')}</span><span>${status} · ${sub}</span></div></div>`}).join('')}</div>`;
+  });
+  $('#castList').innerHTML=html;
+}
+$$('#castMode button').forEach(b=>b.onclick=()=>{castMode=b.dataset.m;$$('#castMode button').forEach(x=>x.classList.toggle('on',x===b));renderCast()});
+$('#myst').innerHTML=MYSTERIES.map((m,i)=>`<div class="mq"><span class="num">${i+1}</span><b>${esc(m.q)}</b><p>${esc(m.a)}</p></div>`).join('');
+
+function renderPC(){
+  let html='',era='';
+  POSTCREDITS.forEach(p=>{
+    if(p.era!==era){if(era)html+='</div>';era=p.era;html+=`<div class="era">${esc(era)}</div><div class="pcgrid">`}
+    const w=W[p.work];
+    html+=`<article class="pc" id="${p.id}"><div class="pimg" data-zoom="${esc(p.title)}">${sceneImg(p.img,p.title)}<span class="src">${esc(w.t)}</span></div>
+      <div class="pt">${esc(p.title)}</div><div class="pw">${esc(p.what)}</div><div class="py"><b>Perché conta · </b>${esc(p.why)}</div></article>`;
+  });
+  $('#pcList').innerHTML=html+'</div>';
+}
+function goPc(id){
+  closeModal(); showTab('verso');
+  setTimeout(()=>{const el=document.getElementById(id); if(!el)return; el.scrollIntoView({behavior:'smooth',block:'center'}); el.classList.add('flash'); setTimeout(()=>el.classList.remove('flash'),1800)},120);
+}
+
+// sotto i 700px le mappe diventano verticali
+const PHONE=matchMedia('(max-width:700px)');
+function chainPhone(links){
+  const col=['#8a949a','#c8a24a','#2fbf71'];
+  const row=([id,t,k])=>{const p=PC[id],w=W[p.work];
+    return `<button class="ch-r" data-pc="${id}" style="--k:${col[k]}"><i></i><span><b>${esc(w.t)}</b><small>${esc(p.title)}</small></span>${k<2?`<em>→ ${esc(t)}</em>`:''}</button>`};
+  const older=links.filter(l=>l[2]<2), dd=links.filter(l=>l[2]===2);
+  return `<div class="ch-sec">Prima: cosa hanno aperto</div>${older.map(row).join('')}
+    <div class="ch-sec dd">Le scene che portano a Doomsday</div>
+    <div class="ch-dd">${dd.map(row).join('')}<div class="ch-end"><b>DOOMSDAY</b><span>${dd.length} scene convergono qui</span></div></div>`;
+}
+function convPhone(groups){
+  const g=groups.map(g=>`<div class="cm-g" style="--gc:${g.color}"><div class="cm-h"><b>${esc(g.name)}</b><span>${esc(g.sub)}</span></div>
+    <div class="cm-m">${g.m.map(id=>{const c=C[id];if(!c)return'';const label=g.alias&&c.a&&!c.a.startsWith('(')?c.a:c.n.split(' ')[0];
+      return `<button class="cm-p" data-char="${id}">${charImg(c,'')}<span>${esc(label)}</span></button>`}).join('')}</div>
+    <div class="cm-e">${esc(g.edge)}</div></div>`).join('');
+  const d=C.doom;
+  return `<div class="cm">${g}<div class="cm-doom" data-char="doom">${d?charImg(d,''):''}<div><b>Victor von Doom</b><span>scienziato · stregone · sovrano della Latveria</span><em>Tutti i fili portano a lui</em></div></div></div>`;
+}
+
+// ---------- mappa dei post-credit (SVG) ----------
+function renderChain(){
+  const links=[
+    ['pc-ironman','Avengers',0],['pc-avengers','Infinity War',0],['pc-darkworld','Infinity War',0],['pc-ultron','Infinity War',0],['pc-iw','Endgame',0],
+    ['pc-blackwidow','Hawkeye → Thunderbolts*',1],['pc-gotg2','Guardiani Vol. 3',1],['pc-quantum','Filone di Kang (chiuso)',1],
+    ['pc-shangchi','Doomsday',2],['pc-mom','Doomsday',2],['pc-marvels','Doomsday',2],['pc-bnw','Doomsday',2],['pc-thunderbolts','Doomsday',2],['pc-ff','Doomsday',2],
+    ['pc-vq','Doomsday',2],['pc-encore-loki','Doomsday',2],['pc-encore-banner','Doomsday',2],['pc-encore-tva','Doomsday',2],['pc-bnd','Doomsday',2],['pc-bnd-strange','Doomsday',2]
+  ];
+  if(PHONE.matches){$('#chainMap').innerHTML=chainPhone(links);return}
+  const left=links.map(l=>l[0]);
+  const targets=[...new Set(links.map(l=>l[1]))];
+  const rowH=40, top=40, H=top+left.length*rowH+20, Wd=1180, lx=20, lw=420, tx=860, tw=290;
+  const col=[ '#8a949a', '#c8a24a', '#2fbf71' ];
+  const ty={}; const nonDD=targets.filter(t=>t!=='Doomsday');
+  // posiziona i target accanto alle loro sorgenti
+  nonDD.forEach(t=>{const idx=links.map((l,i)=>l[1]===t?i:-1).filter(i=>i>=0);ty[t]=top+(idx.reduce((a,b)=>a+b,0)/idx.length)*rowH});
+  const ddIdx=links.map((l,i)=>l[1]==='Doomsday'?i:-1).filter(i=>i>=0);
+  const ddTop=top+ddIdx[0]*rowH-6, ddBot=top+ddIdx[ddIdx.length-1]*rowH+rowH-14;
+  let s=`<svg viewBox="0 0 ${Wd} ${H}" xmlns="http://www.w3.org/2000/svg"><defs>
+    <linearGradient id="ddg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d8f52"/><stop offset="1" stop-color="#0f2a1b"/></linearGradient>
+    <filter id="gl"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>`;
+  s+=`<text x="${lx}" y="24" fill="#97a19c" font-size="12" letter-spacing="3">SCENA DOPO I TITOLI</text><text x="${tx}" y="24" fill="#97a19c" font-size="12" letter-spacing="3">COSA APRE</text>`;
+  links.forEach(([id,t,k],i)=>{
+    const y=top+i*rowH+13, ty2=t==='Doomsday'?(ddTop+ddBot)/2:ty[t]+13;
+    const x1=lx+lw, x2=tx, mx=(x1+x2)/2;
+    s+=`<path d="M${x1} ${y} C ${mx} ${y}, ${mx} ${ty2}, ${x2} ${ty2}" fill="none" stroke="${col[k]}" stroke-opacity="${k===2?.55:.45}" stroke-width="${k===2?2:1.5}"/>`;
+  });
+  links.forEach(([id,t,k],i)=>{
+    const p=PC[id], w=W[p.work], y=top+i*rowH;
+    s+=`<g class="node" data-pc="${id}"><rect x="${lx}" y="${y}" width="${lw}" height="28" rx="8" fill="#121615" stroke="${col[k]}" stroke-opacity=".55"/>
+      <circle cx="${lx+14}" cy="${y+14}" r="4" fill="${col[k]}"/>
+      <text x="${lx+26}" y="${y+18}" fill="#e7ece9" font-size="12.5" font-weight="600">${esc(w.t.length>30?w.t.slice(0,29)+'…':w.t)}</text>
+      <text x="${lx+lw-10}" y="${y+18}" fill="#97a19c" font-size="11.5" text-anchor="end">${esc(p.title.length>34?p.title.slice(0,33)+'…':p.title)}</text></g>`;
+  });
+  nonDD.forEach(t=>{const y=ty[t]; s+=`<rect x="${tx}" y="${y}" width="${tw}" height="28" rx="8" fill="#171c1a" stroke="#aab8b2" stroke-opacity=".35"/><text x="${tx+14}" y="${y+18}" fill="#e7ece9" font-size="12.5" font-weight="600">${esc(t)}</text>`});
+  s+=`<rect x="${tx}" y="${ddTop}" width="${tw}" height="${ddBot-ddTop}" rx="16" fill="url(#ddg)" stroke="#2fbf71" filter="url(#gl)"/>
+     <text x="${tx+tw/2}" y="${(ddTop+ddBot)/2-6}" fill="#e7ece9" font-size="30" font-family="Cinzel,serif" font-weight="900" text-anchor="middle">DOOMSDAY</text>
+     <text x="${tx+tw/2}" y="${(ddTop+ddBot)/2+20}" fill="#bff5d6" font-size="12" text-anchor="middle" letter-spacing="2">${ddIdx.length} SCENE CONVERGONO QUI</text></svg>`;
+  $('#chainMap').innerHTML=s;
+}
+
+// ---------- mappa di convergenza (SVG) ----------
+function renderConv(){
+  const Wd=1180,H=800,cx=590,cy=392;
+  const groups=[
+    {name:'TERRA-616',sub:'Avengers · New Avengers · Wakanda',x:30,y:30,w:420,h:232,ax:450,ay:190,color:'#2fbf71',m:['sam','steve','thor','yelena','bucky','shuri','namor','shangchi','scott','torres'],edge:'→ Doomsday parte 14 mesi dopo Thunderbolts*'},
+    {name:'TERRA-828',sub:'Fantastici Quattro · la Latveria di Doom',x:735,y:30,w:415,h:232,ax:735,ay:190,color:'#3fa7ff',m:['reed','sue','johnny','ben','franklin','herbie'],edge:'→ La loro nave sta entrando nella Terra-616'},
+    {name:'TVA',sub:'chi regge le linee temporali',x:465,y:30,w:250,h:172,ax:590,ay:202,color:'#d98a2b',m:['loki','mobius','peggy'],edge:'→ Loki bussa da Steve e Peggy'},
+    {name:'TERRA-10005',sub:'X-Men originali · l\'universo di Deadpool',x:30,y:548,w:420,h:232,ax:450,ay:600,color:'#e0b13a',m:['xavier','magneto','cyclops','beast','nightcrawler','mystique','gambit'],edge:'→ La TVA la vede in collisione con la Terra-1127',alias:true},
+    {name:'LA COLLEZIONE DI DOOM',sub:'chi potrebbe fermare le incursioni',x:735,y:548,w:415,h:232,ax:735,ay:600,color:'#c0143c',m:['banner','wanda','carol','strange','wong'],edge:'→ Prelevati da Doom o braccati'}
+  ];
+  if(PHONE.matches){$('#convMap').innerHTML=convPhone(groups);return}
+  let s=`<svg viewBox="0 0 ${Wd} ${H}" xmlns="http://www.w3.org/2000/svg"><defs>
+    <radialGradient id="dg"><stop offset="0" stop-color="#2fbf71" stop-opacity=".55"/><stop offset="1" stop-color="#2fbf71" stop-opacity="0"/></radialGradient>
+    <clipPath id="cc"><circle cx="0" cy="0" r="74"/></clipPath>
+    ${groups.map((g,i)=>g.m.map((_,j)=>`<clipPath id="a${i}_${j}"><circle r="21"/></clipPath>`).join('')).join('')}
+  </defs>`;
+  groups.forEach(g=>{
+    const mx=(g.ax+cx)/2;
+    s+=`<path d="M${g.ax} ${g.ay} Q ${mx} ${g.ay} ${cx} ${cy}" fill="none" stroke="${g.color}" stroke-width="2" stroke-dasharray="6 6" opacity=".75"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.6s" repeatCount="indefinite"/></path>`;
+  });
+  s+=`<circle cx="${cx}" cy="${cy}" r="150" fill="url(#dg)"><animate attributeName="r" values="140;160;140" dur="4s" repeatCount="indefinite"/></circle>`;
+  const doomU=url('char/doom');
+  s+=`<g class="node" data-char="doom" transform="translate(${cx} ${cy})"><circle r="78" fill="#0b0e0d" stroke="#2fbf71" stroke-width="3"/>
+      <text y="8" fill="#2fbf71" font-family="Cinzel,serif" font-weight="900" font-size="26" text-anchor="middle">DOOM</text>
+      ${doomU?`<image href="${doomU}" x="-74" y="-74" width="148" height="148" clip-path="url(#cc)" preserveAspectRatio="xMidYMin slice"/>`:''}</g>
+      <text x="${cx}" y="${cy+104}" fill="#e7ece9" font-family="Cinzel,serif" font-weight="700" font-size="18" text-anchor="middle">Victor von Doom</text>
+      <text x="${cx}" y="${cy+124}" fill="#97a19c" font-size="12" text-anchor="middle">scienziato · stregone · sovrano della Latveria</text>`;
+  groups.forEach((g,i)=>{
+    s+=`<rect x="${g.x}" y="${g.y}" width="${g.w}" height="${g.h}" rx="16" fill="#0f1312" stroke="${g.color}" stroke-opacity=".6"/>
+        <text x="${g.x+18}" y="${g.y+28}" fill="${g.color}" font-size="14" font-weight="700" letter-spacing="2.5">${esc(g.name)}</text>
+        <text x="${g.x+18}" y="${g.y+47}" fill="#97a19c" font-size="12">${esc(g.sub)}</text>
+        <text x="${g.x+18}" y="${g.y+g.h-16}" fill="${g.color}" font-size="12" font-weight="600">${esc(g.edge)}</text>`;
+    const per=Math.min(5,g.m.length), step=per>1?(g.w-90)/(per-1):0;
+    g.m.forEach((id,j)=>{
+      const c=C[id]; if(!c)return; const col=j%per,row=Math.floor(j/per);
+      const ax=g.x+45+col*step, ay=g.y+88+row*62;
+      const u=c.img?url(c.img):null;
+      const label=g.alias&&c.a&&!c.a.startsWith('(')?c.a:c.n.split(' ')[0];
+      s+=`<g class="node" data-char="${id}" transform="translate(${ax} ${ay})"><title>${esc(c.n)}</title>
+        <circle r="23" fill="${c.color}" fill-opacity=".35" stroke="${g.color}" stroke-width="1.5"/>
+        <text y="5" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">${esc(initials(c.n))}</text>
+        ${u?`<image href="${u}" x="-21" y="-21" width="42" height="42" clip-path="url(#a${i}_${j})" preserveAspectRatio="xMidYMin slice"/>`:''}
+        <text y="38" fill="#c9d1cd" font-size="11" text-anchor="middle">${esc(label)}</text></g>`;
+    });
+  });
+  s+='</svg>';
+  $('#convMap').innerHTML=s;
+}
+
+// ======================================================= III · FILM
+const FILTERS=[['all','Tutti'],['dd','Lista Doomsday'],['todo','Da vedere'],['f1','Fase 1'],['f2','Fase 2'],['f3','Fase 3'],['f4','Fase 4'],['f5','Fase 5'],['f6','Fase 6'],['serie','Serie TV'],['xmen','X-Men'],['deadpool','Deadpool'],['ff','Fantastici 4']];
+let curFilter='all', fq='';
+$('#fFilters').innerHTML=FILTERS.map(([k,l])=>`<button class="chip ${k==='all'?'on':''}" data-f="${k}">${l}</button>`).join('');
+$$('#fFilters .chip').forEach(b=>b.onclick=()=>{curFilter=b.dataset.f;$$('#fFilters .chip').forEach(x=>x.classList.toggle('on',x===b));renderFilms()});
+$('#fSearch').oninput=e=>{fq=e.target.value.toLowerCase();renderFilms()};
+function match(w){
+  if(fq&&!w.t.toLowerCase().includes(fq))return false;
+  switch(curFilter){
+    case'all':return true; case'dd':return !!DD[w.id]; case'todo':return !isSeen(w.id);
+    case'serie':return w.k==='serie'; case'xmen':return w.s==='xmen'; case'deadpool':return w.s==='deadpool'; case'ff':return w.s==='ff';
+    default:return w.s!=='xmen'&&w.k!=='serie'&&('f'+w.f)===curFilter&&(w.s==='mcu'||w.f);
+  }
+}
+const SAGA={mcu:'MCU',xmen:'X-Men',deadpool:'Deadpool',ff:'Fantastici 4'};
+function renderFilms(){
+  const groups=curFilter==='all'||curFilter==='todo'||curFilter==='dd'
+    ?[['MCU · Fase 1',w=>w.s==='mcu'&&w.k!=='serie'&&w.f===1],['MCU · Fase 2',w=>w.s==='mcu'&&w.k!=='serie'&&w.f===2],['MCU · Fase 3',w=>w.s==='mcu'&&w.k!=='serie'&&w.f===3],['MCU · Fase 4',w=>w.s==='mcu'&&w.k!=='serie'&&w.f===4],['MCU · Fase 5',w=>(w.s==='mcu'||w.id==='deadpool-wolverine')&&w.k!=='serie'&&w.f===5],['MCU · Fase 6',w=>w.s!=='xmen'&&w.k!=='serie'&&w.f===6],['Le serie collegate',w=>w.k==='serie'],['La saga X-Men',w=>w.s==='xmen'],['Deadpool',w=>w.s==='deadpool'&&!w.f],['I Fantastici Quattro prima del MCU',w=>w.s==='ff'&&!w.f]]
+    :[['',()=>true]];
+  let html='';
+  groups.forEach(([name,fn])=>{
+    const items=WORKS.filter(w=>fn(w)&&match(w)); if(!items.length)return;
+    if(name)html+=`<h3 class="h3"><span class="dot" style="color:var(--green);background:var(--green)"></span>${name}</h3>`;
+    html+=`<div class="fgrid">${items.map(w=>`<div class="fcard ${w.k==='serie'?'serie':''} ${isSeen(w.id)?'isseen':''} ${DD[w.id]?'dd':''}" data-work="${w.id}">
+      ${poster(w.id)}<span class="badge">${w.k==='serie'?'Serie':w.k==='edizione'?'Riedizione':(w.f?'Fase '+w.f:SAGA[w.s])}</span>
+      <span class="dot" data-seen="${w.id}" title="Visto / da vedere">✓</span>
+      <div class="fi"><div class="ft">${esc(w.t)}</div><div class="fy">${w.y}</div></div></div>`).join('')}</div>`;
+  });
+  $('#fGrid').innerHTML=html||'<div class="empty">Nessun titolo trovato.</div>';
+  $$('#fGrid .dot[data-seen]').forEach(d=>d.innerHTML='✓');
+}
+
+// ======================================================= IV · PERSONAGGI
+let cFilter='Tutti', cq='';
+$('#cFilters').innerHTML=['Tutti','In Doomsday',...GROUPS].map(g=>`<button class="chip ${g==='Tutti'?'on':''}" data-g="${g}">${g}</button>`).join('');
+$$('#cFilters .chip').forEach(b=>b.onclick=()=>{cFilter=b.dataset.g;$$('#cFilters .chip').forEach(x=>x.classList.toggle('on',x===b));renderChars()});
+$('#cSearch').oninput=e=>{cq=e.target.value.toLowerCase();renderChars()};
+function renderChars(){
+  const list=CHARS.filter(c=>(cFilter==='Tutti'||(cFilter==='In Doomsday'?!!CASTM[c.id]:c.g===cFilter))&&(!cq||(c.n+' '+c.a+' '+c.actor).toLowerCase().includes(cq)));
+  $('#cGrid').innerHTML=list.length?`<div class="cgrid">${list.map(c=>{const cs=CASTM[c.id];
+    return `<div class="ccard" data-char="${c.id}" style="--cc:${c.color}">${charImg(c,'')}<div class="cg"></div>
+      ${cs?`<span class="ddflag ${cs.st}">${cs.st==='c'?'DOOMSDAY':'PROBABILE'}</span>`:''}
+      <div class="ci"><div class="cn">${esc(c.n)}</div><div class="ca">${esc(c.a||c.actor)}</div></div></div>`}).join('')}</div>`:'<div class="empty">Nessun personaggio trovato.</div>';
+}
+
+// ======================================================= MODALS
+function openModal(html,color){$('#mbox').innerHTML=`<button class="mclose" aria-label="Chiudi">×</button>`+html;$('#mbox').style.setProperty('--mc',color||'rgba(47,191,113,.2)');$('#modal').classList.add('on');document.body.style.overflow='hidden';$('#modal').scrollTop=0;$('.mclose').onclick=closeModal}
+function closeModal(){$('#modal').classList.remove('on');document.body.style.overflow=''}
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();$('#lb').classList.remove('on')}});
+
+function openChar(id){
+  const c=C[id]; if(!c)return; const cs=CASTM[id];
+  const steps=(c.path||[]).map(([wid,txt])=>{const w=W[wid];const s=isSeen(wid);
+    return `<div class="step ${s?'s':''}">${poster(wid,'mini')}<div><div class="t" data-work="${wid}" style="cursor:pointer">${esc(w.t)}<small>${w.y}</small>${s?'':'<span class="ns">non visto</span>'}</div><div class="x">${esc(txt)}</div></div></div>`}).join('');
+  const final=`<div class="step final"><div></div><div><div class="t">${cs?(cs.st==='c'?'In Doomsday · confermato':'Doomsday · probabile'):'Prima di Doomsday'}</div><div class="x">${esc(cs&&cs.note?cs.note:c.where)}</div></div></div>`;
+  openModal(`<div class="mtop">${charImg(c,'mimg')}<div style="position:relative">
+      <div class="kicker">${esc(c.g)} · ${esc(c.u)}</div><h2>${esc(c.n)}</h2><div class="alias">${esc([c.a,c.actor].filter(Boolean).join(' · '))}</div>
+      <p class="desc">${esc(c.who)}</p>
+      <div class="where"><b>Dove lo lasciamo</b>${esc(c.where)}</div></div></div>
+    <div class="mbody"><div class="lbl">Il percorso, film per film</div>
+      ${steps?'':'<p class="sub">Nessuna apparizione precedente: è un volto nuovo.</p>'}
+      <div class="flow">${steps}${final}</div></div>`,c.color+'44');
+}
+function openWork(id){
+  const w=W[id]; if(!w)return; const d=DD[id];
+  const inChars=CHARS.filter(c=>(c.path||[]).some(p=>p[0]===id));
+  const pcs=POSTCREDITS.filter(p=>p.work===id);
+  openModal(`<div class="mtop">${poster(id,'mimg')}<div style="position:relative">
+      <div class="kicker">${w.k==='serie'?'Serie':w.k==='edizione'?'Riedizione':'Film'} · ${w.y}${w.f?' · Fase '+w.f:''}</div><h2>${esc(w.t)}</h2>
+      <div style="margin:12px 0 0">${seenBtn(id)}</div>
+      <p class="desc">${esc(w.p)}</p>
+      <div class="where"><b>Da ricordare</b>${esc(w.c)}</div>
+      ${d?`<p style="margin:16px 0 0"><button class="chip on" id="goDD">È nella lista Doomsday · n. ${d.order} → apri la scheda completa</button></p>`:''}
+    </div></div>
+    <div class="mbody">
+      ${pcs.length?`<div class="lbl">Scene dopo i titoli</div><div class="pcmini">${pcs.map(p=>`<div class="pcm" data-pc="${p.id}" style="cursor:pointer"><div><b>${esc(p.title)}</b><span>${esc(p.why)}</span></div></div>`).join('')}</div>`:''}
+      ${inChars.length?`<div class="lbl">Personaggi</div><div class="people">${inChars.map(c=>`<button class="pchip" data-char="${c.id}">${charImg(c,'av')}${esc(c.n)}</button>`).join('')}</div>`:''}
+    </div>`);
+  const g=$('#goDD'); if(g)g.onclick=()=>{closeModal();showTab('doomsday');setTimeout(()=>{const el=document.getElementById('dd-'+id);el.classList.add('open');el.scrollIntoView({behavior:'smooth',block:'start'})},150)};
+}
+function zoom(img,cap){if(!img||!img.src)return;$('#lbImg').src=img.src;$('#lbCap').textContent=cap||'';$('#lb').classList.add('on')}
+$('#lb').onclick=()=>$('#lb').classList.remove('on');
+
+// ======================================================= SPUNTE SU ALTRI DISPOSITIVI
+function openSync(){
+  const online=/^https?:$/.test(location.protocol);
+  const code=seenCode(), link=online?location.origin+location.pathname+'?s='+code:'';
+  const n=WORKS.filter(w=>isSeen(w.id)).length;
+  openModal(`<div class="syncbox"><div class="kicker">Le tue spunte</div><h2>Portale su un altro dispositivo</h2>
+    <p>Hai segnato <b>${n}</b> titoli su ${WORKS.length}. Le spunte restano salvate solo in questo browser: per ritrovarle sul telefono o sul PC, apri lì questo link (mandatelo su WhatsApp o per mail).</p>
+    ${online?`<div class="linkrow"><input id="syncLink" readonly value="${esc(link)}"><button class="btn" id="syncCopy">Copia</button></div>`
+      :`<p>Il link funziona dalla versione online del sito. Il codice delle tue spunte è <b>${code}</b>: aggiungi <b>?s=${code}</b> in fondo all'indirizzo del sito.</p>`}
+    <div class="okmsg" id="syncMsg"></div>
+    <p style="color:var(--muted);font-size:13.5px;margin-top:18px">Se lo condividi con un amico, mandagli il link normale del sito, senza il pezzo dopo il punto interrogativo: partirà con le sue spunte, da zero.</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn ghost" id="syncReset">Azzera tutte le spunte</button></div></div>`);
+  const cp=$('#syncCopy');
+  if(cp)cp.onclick=async()=>{const i=$('#syncLink');try{await navigator.clipboard.writeText(i.value);$('#syncMsg').textContent='Link copiato.'}catch(e){i.select();i.setSelectionRange(0,9999);$('#syncMsg').textContent='Link selezionato: tienilo premuto per copiarlo.'}};
+  let armed=false;
+  $('#syncReset').onclick=e=>{
+    if(!armed){armed=true;e.target.textContent='Tocca di nuovo per confermare';e.target.classList.add('warn');return}
+    seen={};WORKS.forEach(w=>seen[w.id]=false);saveSeen();refreshSeen();closeModal();
+  };
+}
+$('#syncBtn').onclick=openSync;
+PHONE.addEventListener('change',()=>{renderConv();renderChain()});
+
+// ======================================================= INIT
+renderDD(); renderUnseen(); renderConv(); renderChain(); renderPC(); renderCast(); renderFilms(); renderChars(); refreshStats();
+const h=location.hash.slice(1); if(['doomsday','verso','film','pers'].includes(h))showTab(h);
+})();
+</script>
+</body>
+</html>
