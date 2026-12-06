@@ -123,7 +123,7 @@ window.WORKS = [
   // ------------------------------------------------ FASE 6
   { id:'ff-2025', t:'I Fantastici 4 – Gli inizi', y:2025, k:'film', s:'ff', f:6, seen:true,
     p:"Su una Terra retrofuturistica anni '60 (Terra-828), Reed, Sue, Johnny e Ben aspettano il primo figlio quando arriva Galactus, che vuole il neonato Franklin. La famiglia rifiuta lo scambio e sconfigge il divoratore di mondi; Sue muore e Franklin la riporta in vita.",
-    c:"Durante i titoli Doom si inginocchia accanto a Franklin, quattro anni dopo." },
+    c:"Durante i titoli, quattro anni dopo, Doom compare accanto a Franklin con la maschera in mano." },
   { id:'brand-new-day', t:'Spider-Man: Brand New Day', y:2026, k:'film', s:'mcu', f:6, seen:false,
     p:"Quattro anni dopo No Way Home, Peter protegge New York da anonimo. Sviluppa nuovi poteri incontrollabili e scontra la telepate Jean Grey, che attacca il Department of Damage Control per scoprire cosa è successo alla sorella Sara. Con l'aiuto di Bruce Banner, Punisher, MJ e Yelena, Peter la ferma ma sceglie di capirla. Si riavvicina a Ned.",
     c:"Nella riedizione Strange riappare nel Sanctum e avverte Wong: Doom sta collezionando chi può fermare le incursioni." },

@@ -146,7 +146,7 @@ window.DOOMSDAY = [
     long:[
       "Sulla Terra-828, una Terra retrofuturistica anni '60, i Fantastici Quattro sono eroi da quattro anni: Reed, Sue, il fratello Johnny e l'amico Ben. Sue scopre di essere incinta.",
       "Arriva Shalla-Bal, la Silver Surfer, ad annunciare Galactus, il divoratore di mondi. Galactus offre di risparmiare la Terra in cambio del bambino non ancora nato, perché percepisce un potere cosmico in lui. Reed e Sue rifiutano e il mondo si arrabbia con loro.",
-      "Franklin nasce; Reed studia un piano dopo l'altro e alla fine usa il bambino come esca per teletrasportare Galactus lontano. Sue lo spinge nel portale ma muore per lo sforzo; Franklin la riporta in vita. Durante i titoli, quattro anni dopo, Sue trova un uomo con il mantello verde inginocchiato accanto al figlio: Doom."
+      "Franklin nasce; Reed studia un piano dopo l'altro e alla fine usa il bambino come esca per teletrasportare Galactus lontano. Sue lo spinge nel portale ma muore per lo sforzo; Franklin la riporta in vita. Durante i titoli, quattro anni dopo, Sue trova accanto al figlio un uomo con il mantello verde e una maschera di metallo in mano: Doom."
     ],
     scenes:[['scene/ff-2025-1','La famiglia Richards'],['scene/ff-2025-2','I Fantastici Quattro davanti a Galactus'],['scene/ff-2025-3','Sue e Franklin']],
     chars:['reed','sue','johnny','ben','franklin','herbie','galactus','doom'], pcs:['pc-ff'] },
@@ -230,7 +230,7 @@ window.POSTCREDITS = [
     what:"14 mesi dopo i New Avengers vivono nella ex Torre degli Avengers. Litigano sul nome: Sam Wilson contesta il loro diritto di chiamarsi «Avengers». Un allarme: una navicella entra nell'atmosfera da un'altra realtà. Sul monitor c'è il simbolo dei Fantastici Quattro.",
     why:"Doomsday comincia proprio 14 mesi dopo Thunderbolts*." },
   { id:'pc-ff', work:'ff-2025', era:'Saga del Multiverso', img:'char/doom', title:'Doom e Franklin',
-    what:"Quattro anni dopo, Sue legge una storia a Franklin. Si allontana un momento e, quando torna, trova un uomo con un mantello verde inginocchiato accanto al bambino. Tiene in mano la maschera. Non vediamo il volto.",
+    what:"Quattro anni dopo, Sue legge una storia a Franklin. Si allontana un momento e, quando torna, trova accanto al bambino un uomo con un mantello verde. Tiene in mano una maschera di metallo. Non vediamo il volto.",
     why:"Doom vive sulla Terra-828 ed è interessato al potere di Franklin." },
   { id:'pc-vq-ultron', work:'visionquest', era:'2026 · verso Doomsday', img:'char/ultron', title:'Ultron ha tenuto Jocasta',
     what:"Scopriamo che Ultron, ormai con un corpo, ha conservato il drive con i dati di Jocasta.",
